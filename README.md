@@ -62,6 +62,6 @@ To try it locally: `python3 -m http.server` in this folder, then open http://loc
 
 ## License
 
-Copyright 2026 Nick. All rights reserved. This code is shared for viewing only, and no
+Copyright 2026 to the owner of the MrForrester account. All rights reserved. This code is shared for viewing only, and no
 permission is given to copy, modify or reuse it. The vendored Supabase client in `vendor/`
 keeps its own MIT license (`vendor/supabase-LICENSE`).
