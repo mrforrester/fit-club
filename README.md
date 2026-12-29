@@ -59,3 +59,9 @@ Plain HTML, CSS and JavaScript modules. No build step.
 | `vendor/supabase.js` | Supabase JS client v2.120.0 (MIT), vendored so the app works offline |
 
 To try it locally: `python3 -m http.server` in this folder, then open http://localhost:8000.
+
+## License
+
+Copyright 2026 Nick. All rights reserved. This code is shared for viewing only, and no
+permission is given to copy, modify or reuse it. The vendored Supabase client in `vendor/`
+keeps its own MIT license (`vendor/supabase-LICENSE`).
